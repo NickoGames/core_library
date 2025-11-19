@@ -1,0 +1,20 @@
+{
+    "name": "Unity.Core",
+    "rootNamespace": "",
+    "references": [
+        "GUID:1d419ae17b3bc0443a27d9347a601937",
+        "GUID:9e24947de15b9834991c9d8411ea37cf",
+        "GUID:84651a3751eca9349aac36a66bba901b",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:e424c11da76da2b4d9e872f78dcc001b"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

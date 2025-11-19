@@ -1,0 +1,5 @@
+{
+  "floatValue": 0.0,
+  "stringValue": null,
+  "boolValue": false
+}

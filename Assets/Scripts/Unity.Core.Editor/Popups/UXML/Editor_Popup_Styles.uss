@@ -1,0 +1,218 @@
+.default_background {
+    flex-grow: 1;
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-left-color: rgb(30, 30, 30);
+    border-right-color: rgb(30, 30, 30);
+    border-top-color: rgb(30, 30, 30);
+    border-bottom-color: rgb(30, 30, 30);
+}
+
+.context_button_popup_background {
+    background-color: rgb(242, 242, 242);
+    flex-direction: row;
+    margin-left: 30px;
+    border-left-color: rgb(216, 216, 216);
+    border-right-color: rgb(216, 216, 216);
+    border-top-color: rgb(216, 216, 216);
+    border-bottom-color: rgb(216, 216, 216);
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+}
+
+.context_button_popup_button {
+    color: rgb(30, 30, 30);
+    -unity-text-align: upper-left;
+    background-color: rgba(0, 0, 0, 0);
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    padding-left: 30px;
+    padding-right: 0;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    margin-left: 0;
+    border-left-color: rgb(30, 30, 30);
+    border-right-color: rgb(30, 30, 30);
+    border-top-color: rgb(30, 30, 30);
+    border-bottom-color: rgb(30, 30, 30);
+}
+
+.context_button_popup_button:hover {
+    color: rgb(30, 30, 30);
+    -unity-text-align: upper-left;
+    background-color: rgb(145, 201, 247);
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    margin-left: 0;
+    padding-left: 30px;
+    padding-right: 0;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    border-left-color: rgb(30, 30, 30);
+    border-right-color: rgb(30, 30, 30);
+    border-top-color: rgb(30, 30, 30);
+    border-bottom-color: rgb(30, 30, 30);
+}
+
+.search_popup_return_button {
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 1px;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    background-color: rgba(88, 88, 88, 0);
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    -unity-background-image-tint-color: rgba(255, 255, 255, 255);
+}
+
+.search_popup_return_button:hover {
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 1px;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    background-color: rgb(88, 88, 88);
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    -unity-background-image-tint-color: rgba(47, 47, 47, 255);
+}
+
+.search_popup_item_select_button {
+    background-color: rgba(0, 0, 0, 0);
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    padding-left: 20px;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    -unity-text-align: middle-left;
+    flex-grow: 1;
+    height: 100%;
+}
+
+.search_popup_item_select_button:hover {
+    background-color: rgb(115, 115, 115);
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    padding-left: 20px;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    -unity-text-align: middle-left;
+    flex-grow: 1;
+    height: 100%;
+}
+
+.search_popup_arrow_button {
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    background-image: url('project://database/Assets/3rdParty/Demigiant/DemiLib/Core/Editor/Imgs/ico_foldout_closed.png?fileID=2800000&guid=301c130dbb4bbba4e87072804939c861&type=3#ico_foldout_closed');
+    width: 25px;
+    height: 25px;
+    background-color: rgba(56, 56, 56, 0);
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.search_popup_arrow_button:hover {
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    background-image: url('project://database/Assets/3rdParty/Demigiant/DemiLib/Core/Editor/Imgs/ico_foldout_closed.png?fileID=2800000&guid=301c130dbb4bbba4e87072804939c861&type=3#ico_foldout_closed');
+    width: 25px;
+    height: 25px;
+    background-color: rgba(56, 56, 56, 0);
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    -unity-background-image-tint-color: rgba(128, 128, 128, 255);
+}
+
+.default_caption_text {
+    background-color: rgb(53, 53, 53);
+    border-bottom-width: 1px;
+    border-bottom-color: rgb(30, 30, 30);
+    padding-top: 2px;
+    padding-bottom: 2px;
+    padding-left: 5px;
+    color: rgb(255, 255, 255);
+    -unity-font-style: normal;
+    font-size: 12px;
+}

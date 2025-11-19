@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Scripts/Unity.Core.Editor/Popups/UXML/Editor_Popup_Styles.uss?fileID=7433441132597879392&amp;guid=0134255fe7b73724db387da88e8b8173&amp;type=3#Editor_Popup_Styles" />
+    <ui:VisualElement name="Main" style="flex-direction: row; border-bottom-width: 1px; border-bottom-color: rgb(36, 36, 36); height: 25px; align-items: center;">
+        <ui:Button text="Button" display-tooltip-when-elided="true" name="SelectButton" class="search_popup_item search_popup_item_select_button" />
+        <ui:Button display-tooltip-when-elided="true" name="OpenChildrenButton" class="search_popup_arrow_button" style="width: 15px; height: 15px;" />
+    </ui:VisualElement>
+</ui:UXML>

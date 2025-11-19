@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <Style src="Editor_Popup_Styles.uss" />
+    <ui:Button text="Button" display-tooltip-when-elided="true" name="button" class="context_button_popup_button" style="margin-right: 0; flex-direction: row-reverse;">
+        <ui:Label text="&gt;" display-tooltip-when-elided="true" name="foldout_icon" style="color: rgba(0, 0, 0, 255);" />
+    </ui:Button>
+</ui:UXML>

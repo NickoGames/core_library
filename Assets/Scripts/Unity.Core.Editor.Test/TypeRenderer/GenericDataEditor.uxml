@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <ui:Label text="Generic Data Editor" display-tooltip-when-elided="true" style="font-size: 24px;" />
+    <uie:Toolbar>
+        <uie:ToolbarButton text="Load" display-tooltip-when-elided="true" />
+        <uie:ToolbarButton text="Save" display-tooltip-when-elided="true" />
+    </uie:Toolbar>
+    <ui:Label text="Current Class Name:" display-tooltip-when-elided="true" />
+    <uie:ObjectField label="Assetfield" type="UnityEngine.TextAsset, UnityEngine.CoreModule" name="textAssetField" />
+    <ui:ScrollView name="contentField" />
+</ui:UXML>

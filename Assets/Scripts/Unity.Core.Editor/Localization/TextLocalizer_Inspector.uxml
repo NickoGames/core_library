@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <ui:VisualElement name="Header" style="flex-direction: row; margin-bottom: 1px; margin-top: 1px; min-width: auto; min-height: auto; flex-grow: 0; flex-wrap: nowrap;">
+        <uie:ToolbarSearchField focusable="true" name="LocaKeySearchField" style="flex-grow: 1; min-height: 0; width: auto; flex-wrap: wrap; flex-basis: 0;" />
+        <ui:Button text="Create New" display-tooltip-when-elided="true" name="NewLocaKeyButton" enable-rich-text="true" style="height: 21px; width: 80px; flex-grow: 1; max-width: 80px;" />
+    </ui:VisualElement>
+    <ui:ScrollView name="LocaKeyScrollView" style="max-height: 150px; min-height: 0; flex-direction: row; justify-content: space-between; flex-wrap: wrap; white-space: normal; margin-bottom: 1px;" />
+    <ui:VisualElement name="LocalizationPreviewRoot">
+        <ui:VisualElement name="Header" style="flex-direction: row; justify-content: space-between; margin-bottom: 1px;">
+            <ui:Label text="Localized Text" display-tooltip-when-elided="true" style="max-width: none;" />
+            <ui:Toggle label="Enable Editing" name="EnableLocaEditingToggle" />
+        </ui:VisualElement>
+        <ui:TextField text="filler text" name="LocalizationPreviewTextField" value="filler text" multiline="true" style="min-height: auto;" />
+    </ui:VisualElement>
+</ui:UXML>

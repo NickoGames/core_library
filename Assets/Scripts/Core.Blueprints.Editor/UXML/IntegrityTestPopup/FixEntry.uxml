@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <Style src="project://database/Assets/Scripts/Core.Blueprints.Editor/IntegrityTestPopup/UXML/TestPopup.uss?fileID=7433441132597879392&amp;guid=5a0781b167fe5214f8dc7b91c11aedda&amp;type=3#TestPopup" />
+    <ui:VisualElement name="Main" focusable="false" style="justify-content: space-between; flex-direction: row; align-items: center; padding-left: 5px; margin-top: 5px; margin-bottom: 5px; height: 20px;">
+        <ui:Label text="Caption" display-tooltip-when-elided="true" name="CaptionLabel" class="fix_entry_caption" />
+        <ui:VisualElement name="IconPanel" style="height: 100%; flex-grow: 1; align-items: flex-start; justify-content: center; margin-left: 5px;">
+            <ui:VisualElement name="QuestionMarkElement" class="fix_entry_question_icon" />
+        </ui:VisualElement>
+        <ui:VisualElement name="RunButtonPanel" style="align-items: center; flex-direction: column; border-left-width: 1px; border-left-color: rgb(47, 47, 47); border-right-color: rgb(47, 47, 47); border-top-color: rgb(47, 47, 47); border-bottom-color: rgb(47, 47, 47); padding-left: 5px; padding-right: 5px; flex-grow: 0; height: 100%; width: 60px; justify-content: space-around;">
+            <ui:Button text="Run" display-tooltip-when-elided="true" name="RunButton" class="fix_entry_run_button" />
+            <ui:VisualElement name="CheckMarkElement" class="fix_entry_checkmark_icon fix_entry_check_mark_icon" />
+            <ui:VisualElement name="WarningElement" class="fix_entry_warning_icon" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <Style src="project://database/Assets/Scripts/Core.Blueprints.Editor/UXML/ResolveMenu/ResolveMenu.uss?fileID=7433441132597879392&amp;guid=abeb8a62fb29fbd4c889ef779cf09272&amp;type=3#ResolveMenu" />
+    <ui:VisualElement name="ResolveOptionsPanel" style="flex-direction: row; align-items: center;">
+        <uie:EnumField value="Center" name="MethodEnumField" class="resolve_options_method_enum" />
+        <ui:TextField picking-mode="Ignore" readonly="true" name="ValueTextField" focusable="false" class="resolve_options_value_field" />
+        <ui:Button display-tooltip-when-elided="true" name="OpenSelectionButton" class="resolve_options_selection_button" />
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Template name="ResolveOptions" src="project://database/Assets/Scripts/Core.Blueprints.Editor/UXML/ResolveMenu/ResolveOptions.uxml?fileID=9197481963319205126&amp;guid=f5408188580fa7c499ea9db870938707&amp;type=3#ResolveOptions" />
+    <Style src="project://database/Assets/Scripts/Core.Blueprints.Editor/UXML/ResolveMenu/ResolveMenu.uss?fileID=7433441132597879392&amp;guid=abeb8a62fb29fbd4c889ef779cf09272&amp;type=3#ResolveMenu" />
+    <ui:VisualElement name="Main" style="flex-grow: 0; flex-direction: row; align-items: center; height: 30px; width: 100%;">
+        <ui:Label text="FieldName" display-tooltip-when-elided="true" name="FieldNameLabel" style="flex-grow: 1;" />
+        <ui:Instance template="ResolveOptions" name="ResolveOptions" style="width: 350px; min-width: 250px;" />
+    </ui:VisualElement>
+</ui:UXML>

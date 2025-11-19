@@ -1,0 +1,203 @@
+.blueprint_name_toolbar {
+    align-items: center;
+    padding-left: 5px;
+    background-color: rgb(47, 47, 47);
+    height: 30px;
+    border-bottom-width: 2px;
+}
+
+.blueprint_name_label {
+    font-size: 14px;
+    -unity-font-style: bold;
+    min-width: 200px;
+    background-color: rgb(35, 35, 35);
+    border-top-left-radius: 1px;
+    border-bottom-left-radius: 1px;
+    border-top-right-radius: 1px;
+    border-bottom-right-radius: 1px;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 5px;
+    padding-right: 5px;
+    height: 20px;
+    flex-direction: row;
+    align-items: center;
+    -unity-text-align: middle-left;
+}
+
+.blueprint_switch_button {
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+    width: 10px;
+    height: 10px;
+    background-image: url('project://database/Assets/Scripts/Core.Blueprints.Editor/Icons/left_arriw_icon.png?fileID=2800000&guid=532b2ffd8e0ce8847b0e0a3bc5b728d9&type=3#left_arriw_icon');
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    -unity-background-image-tint-color: rgba(83, 83, 83, 255);
+}
+
+.blueprint_switch_button:hover {
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+    width: 10px;
+    height: 10px;
+    background-image: url('project://database/Assets/Scripts/Core.Blueprints.Editor/Icons/left_arriw_icon.png?fileID=2800000&guid=532b2ffd8e0ce8847b0e0a3bc5b728d9&type=3#left_arriw_icon');
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    -unity-background-image-tint-color: rgba(140, 140, 140, 255);
+}
+
+.test_entries_scroll_view {
+    flex-grow: 1;
+}
+
+.bottom_panel {
+    height: 60px;
+    border-left-color: rgb(47, 47, 47);
+    border-right-color: rgb(47, 47, 47);
+    border-top-color: rgb(47, 47, 47);
+    border-bottom-color: rgb(47, 47, 47);
+    border-top-width: 2px;
+    padding-left: 5px;
+    padding-top: 5px;
+    padding-right: 5px;
+    padding-bottom: 5px;
+    justify-content: space-around;
+}
+
+.bottom_column {
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.bottom_column_entry {
+    flex-direction: row;
+    width: 150px;
+}
+
+.bottom_column_entry_caption {
+    margin-right: 5px;
+    width: 100px;
+}
+
+.bottom_column_entry_value {
+}
+
+.test_entry_background {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    height: 21px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgb(35, 35, 35);
+    background-color: rgb(53, 52, 52);
+}
+
+.test_entry_foldout {
+    border-bottom-color: rgb(35, 35, 35);
+    border-top-width: 0;
+    border-bottom-width: 1px;
+}
+
+.test_entry_details_label {
+    font-size: 12px;
+    flex-grow: 1;
+    margin-top: 2px;
+    height: auto;
+    padding-left: 0;
+    padding-right: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    max-height: 60px;
+    white-space: normal;
+}
+
+.test_entry_test_name_label {
+    font-size: 10px;
+    height: 12px;
+    -unity-text-align: lower-left;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+.test_entry_fix_toolbar {
+    align-items: center;
+    justify-content: space-between;
+    border-top-width: 1px;
+    border-bottom-width: 0;
+}
+
+.test_entry_fix_caption {
+}
+
+.test_entry_fix_scroll_view {
+    flex-grow: 0;
+    height: auto;
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 1px;
+    border-bottom-width: 0;
+    border-left-color: rgb(35, 35, 35);
+    border-right-color: rgb(35, 35, 35);
+    border-top-color: rgb(35, 35, 35);
+    border-bottom-color: rgb(35, 35, 35);
+    max-height: 100px;
+}
+
+.fix_entry_caption {
+    flex-grow: 0;
+    flex-shrink: 1;
+}
+
+.fix_entry_question_icon {
+    width: 12px;
+    height: 12px;
+    background-image: url('project://database/Assets/Scripts/Core.Blueprints.Editor/Icons/question_icon.png?fileID=2800000&guid=939788d8dd46c814ba295de3b54afb36&type=3#question_icon');
+}
+
+.fix_entry_run_button {
+}
+
+.fix_entry_warning_icon {
+    width: 12px;
+    height: 12px;
+    background-image: url('project://database/Assets/Scripts/Core.Blueprints.Editor/Icons/warning_icon.png?fileID=2800000&guid=a20d752747c0f9e4899736e4b6afd81d&type=3#warning_icon');
+    display: none;
+}
+
+.fix_entry_check_mark_icon {
+    background-image: url('project://database/Assets/Scripts/Core.Blueprints.Editor/Icons/checkmark_icon.PNG?fileID=2800000&guid=bf8434c184b683b49a61e18b53a60285&type=3#checkmark_icon');
+    width: 12px;
+    height: 12px;
+    display: none;
+}

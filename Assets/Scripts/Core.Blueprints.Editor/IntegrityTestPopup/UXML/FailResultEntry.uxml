@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="True">
+    <Style src="project://database/Assets/Scripts/Core.Blueprints.Editor/IntegrityTestPopup/UXML/TestPopup.uss?fileID=7433441132597879392&amp;guid=5a0781b167fe5214f8dc7b91c11aedda&amp;type=3#TestPopup" />
+    <ui:VisualElement name="Main" focusable="false" style="justify-content: flex-start; flex-grow: 1;">
+        <ui:VisualElement name="BackgroundElement" class="test_entry_background" />
+        <ui:Foldout text="Test Name" value="true" name="MainFoldout" focusable="false" class="test_entry_foldout">
+            <ui:Label text="Details" display-tooltip-when-elided="true" name="DetailsLabel" class="test_entry_details_label" />
+            <ui:Label text="Test: Name" display-tooltip-when-elided="true" name="TestNameLabel" class="test_entry_test_name_label" />
+            <uie:Toolbar name="FixHeaderToolbar" class="test_entry_fix_toolbar">
+                <ui:Label text="Fixes" display-tooltip-when-elided="true" name="FixesHeaderLabel" class="test_entry_fix_caption" />
+            </uie:Toolbar>
+            <ui:ScrollView scroll-deceleration-rate="0,135" elasticity="0,1" name="FixEntryScrollView" class="test_entry_fix_scroll_view" />
+        </ui:Foldout>
+    </ui:VisualElement>
+</ui:UXML>

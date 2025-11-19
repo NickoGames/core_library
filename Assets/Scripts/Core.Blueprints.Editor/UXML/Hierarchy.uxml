@@ -1,0 +1,11 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/Scripts/Core.Blueprints.Editor/UXML/BlueprintEditor.uss?fileID=7433441132597879392&amp;guid=19199e4ebc94ec24582fc3befac2c423&amp;type=3#BlueprintEditor" />
+    <ui:VisualElement name="Main" style="flex-grow: 1; flex-direction: column; border-left-color: rgb(30, 30, 30); border-right-color: rgb(30, 30, 30); border-left-width: 1px; border-right-width: 1px;">
+        <ui:VisualElement name="BlueprintHeader" class="default_header" style="flex-direction: row; justify-content: space-between; flex-grow: 0; height: 30px; align-items: center; border-left-color: rgb(30, 30, 30); border-top-color: rgb(30, 30, 30); border-bottom-color: rgb(30, 30, 30); border-left-width: 0; border-right-width: 0; border-bottom-width: 1px;">
+            <ui:Label text="Blueprints" display-tooltip-when-elided="true" name="Caption" class="defaulft_header_text" style="flex-grow: 1; flex-shrink: 1; height: auto; width: auto; -unity-font-style: normal;" />
+            <uie:ToolbarPopupSearchField focusable="true" name="BlueprintSearchField" class="default_searchbar" />
+            <ui:Button text="+" display-tooltip-when-elided="true" name="CreateBlueprintButton" class="add_button" />
+        </ui:VisualElement>
+        <ui:ScrollView scroll-deceleration-rate="0,135" elasticity="0,1" name="BlueprintList" style="flex-grow: 1; height: auto; border-top-width: 1px; border-top-color: rgb(30, 30, 30);" />
+    </ui:VisualElement>
+</ui:UXML>

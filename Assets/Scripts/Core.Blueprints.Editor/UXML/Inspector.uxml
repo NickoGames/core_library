@@ -1,0 +1,23 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/Scripts/Core.Blueprints.Editor/UXML/BlueprintEditor.uss?fileID=7433441132597879392&amp;guid=19199e4ebc94ec24582fc3befac2c423&amp;type=3#BlueprintEditor" />
+    <ui:VisualElement name="Main" focusable="true" style="flex-grow: 1; flex-direction: column; border-left-color: rgb(30, 30, 30); border-right-color: rgb(30, 30, 30); border-left-width: 1px; border-right-width: 1px;">
+        <ui:VisualElement name="BlueprintHeader" class="default_header" style="flex-direction: row; align-items: center; height: 30px; justify-content: space-between; border-top-color: rgb(30, 30, 30); border-bottom-color: rgb(30, 30, 30); border-right-width: 0; min-height: 30px; border-left-width: 0;">
+            <ui:TextField picking-mode="Ignore" value="filler text" name="BlueprintNameTextField" style="flex-grow: 0; margin-left: 5px; width: 150px;" />
+            <ui:VisualElement name="VariantSelection" style="height: 100%; width: 176px; flex-direction: row; align-items: center; flex-grow: 1;">
+                <ui:Button display-tooltip-when-elided="true" name="SelectPreviousVariantButton" class="folding_button" style="margin-right: 0; background-image: url(&apos;project://database/Assets/Scripts/Core.Blueprints.Editor/Icons/left_arriw_icon.png?fileID=21300000&amp;guid=532b2ffd8e0ce8847b0e0a3bc5b728d9&amp;type=3#left_arriw_icon&apos;);" />
+                <ui:TextField picking-mode="Ignore" value="filler text" name="VariantNameTextField" readonly="false" style="flex-grow: 0; margin-left: 5px; width: 100px; padding-left: 0;" />
+                <ui:Button display-tooltip-when-elided="true" name="SelectNextVariantButton" class="folding_button" style="margin-right: 0; background-image: url(&apos;project://database/Assets/Scripts/Core.Blueprints.Editor/Icons/right_arriw_icon.png?fileID=21300000&amp;guid=7498beb322133dd46918b82df9feb75b&amp;type=3#right_arriw_icon&apos;);" />
+                <ui:Button display-tooltip-when-elided="true" name="OpenVariantSelectionButton" class="folding_button" style="margin-right: 5px; margin-left: 5px;" />
+                <ui:Button display-tooltip-when-elided="true" name="CreateVariantButton" text="+" class="add_button" />
+            </ui:VisualElement>
+            <ui:Button text="Delete" display-tooltip-when-elided="true" name="DeleteBlueprintButton" style="flex-grow: 0; flex-shrink: 0;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="ComponentHeader" class="default_header" style="height: 30px; flex-direction: row; align-items: center; justify-content: space-between; border-top-color: rgb(30, 30, 30); border-bottom-color: rgb(30, 30, 30); border-bottom-width: 2px; min-height: 30px; border-left-width: 0; border-right-width: 0; border-top-width: 1px;">
+            <ui:Label text="Components" display-tooltip-when-elided="true" name="Caption" class="defaulft_header_text" style="flex-grow: 1; flex-shrink: 1; height: auto; width: auto; -unity-font-style: normal;" />
+            <ui:DropdownField index="0" name="ComponentCategoryDropdown" style="width: 20%;" />
+            <uie:ToolbarPopupSearchField focusable="true" name="ComponentSearchField" class="default_searchbar" />
+            <ui:Button text="+" display-tooltip-when-elided="true" name="CreateComponentButton" class="add_button" />
+        </ui:VisualElement>
+        <ui:ScrollView scroll-deceleration-rate="0,135" elasticity="0,1" name="ComponentList" style="flex-grow: 1; justify-content: flex-start;" />
+    </ui:VisualElement>
+</ui:UXML>

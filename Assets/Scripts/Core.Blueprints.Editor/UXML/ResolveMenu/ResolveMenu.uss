@@ -1,0 +1,144 @@
+.header_toolbar {
+    align-items: center;
+    height: 31px;
+}
+
+.bottom_toolbar {
+    height: 30px;
+    align-items: center;
+    border-bottom-width: 0;
+    border-top-width: 1px;
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.information_foldout {
+}
+
+.component_scrollview {
+}
+
+.component_background_element {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    height: 20px;
+    border-left-color: rgb(35, 35, 35);
+    border-right-color: rgb(35, 35, 35);
+    border-top-color: rgb(35, 35, 35);
+    border-bottom-color: rgb(35, 35, 35);
+    border-bottom-width: 1px;
+    background-color: rgb(53, 53, 53);
+}
+
+.component_foreground_element {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    border-left-color: rgb(35, 35, 35);
+    border-right-color: rgb(35, 35, 35);
+    border-top-color: rgb(35, 35, 35);
+    border-bottom-color: rgb(35, 35, 35);
+    border-bottom-width: 1px;
+    flex-grow: 1;
+}
+
+.component_main_foldout {
+}
+
+.resolving_info_button {
+    width: 12px;
+    height: 12px;
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    background-color: rgba(88, 88, 88, 0);
+    background-image: url('project://database/Assets/Scripts/Core.Blueprints.Editor/Icons/question_icon.png?fileID=2800000&guid=939788d8dd46c814ba295de3b54afb36&type=3#question_icon');
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-left: 5px;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.component_field_scrollview {
+    width: 100%;
+    padding-left: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 8px;
+    flex-grow: 1;
+}
+
+.resolve_options_method_enum {
+    width: 150px;
+    min-width: 100px;
+}
+
+.resolve_options_value_field {
+    width: 100px;
+    padding-left: 5px;
+    flex-grow: 1;
+}
+
+.resolve_options_selection_button {
+    width: 12px;
+    height: 12px;
+    background-image: url('project://database/Assets/Scripts/Core.Blueprints.Editor/Icons/folding_icon.png?fileID=2800000&guid=b153b890c4c1556458375781b88a93e6&type=3#folding_icon');
+    margin-left: 0;
+    margin-right: 5px;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    background-color: rgba(88, 88, 88, 0);
+    -unity-background-image-tint-color: rgba(83, 83, 83, 255);
+}
+
+.resolve_options_selection_button:hover {
+    width: 12px;
+    height: 12px;
+    background-image: url('project://database/Assets/Scripts/Core.Blueprints.Editor/Icons/folding_icon.png?fileID=2800000&guid=b153b890c4c1556458375781b88a93e6&type=3#folding_icon');
+    margin-left: 0;
+    margin-right: 5px;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    background-color: rgba(88, 88, 88, 0);
+    -unity-background-image-tint-color: rgb(140, 140, 140);
+}

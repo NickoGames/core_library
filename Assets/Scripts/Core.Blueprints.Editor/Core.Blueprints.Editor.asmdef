@@ -1,0 +1,24 @@
+{
+    "name": "Core.Blueprints.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:1d419ae17b3bc0443a27d9347a601937",
+        "GUID:cb0e9031481d7754f8a873130344a35c",
+        "GUID:e424c11da76da2b4d9e872f78dcc001b",
+        "GUID:dbc98d1437555de41807745b2aa001ac",
+        "GUID:a56f05f35f5bab947aec72b3764e8acf",
+        "GUID:45080ba00abdb27488bbabe7cdd7f288",
+        "GUID:9e24947de15b9834991c9d8411ea37cf"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

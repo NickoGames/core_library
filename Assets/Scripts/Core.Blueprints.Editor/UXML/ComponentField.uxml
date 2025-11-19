@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <Style src="project://database/Assets/Scripts/Core.Blueprints.Editor/UXML/BlueprintEditor.uss?fileID=7433441132597879392&amp;guid=19199e4ebc94ec24582fc3befac2c423&amp;type=3#BlueprintEditor" />
+    <ui:GroupBox name="Main" style="margin-left: 0; margin-right: 0; margin-top: 0; margin-bottom: 0; padding-left: 0; padding-top: 0; padding-bottom: 0; flex-direction: row; flex-grow: 0; justify-content: flex-start; align-items: center; padding-right: 5px;">
+        <ui:VisualElement name="FieldElement" style="flex-grow: 1; margin-right: 5px;" />
+        <ui:VisualElement name="ButtonPanel" style="flex-grow: 0; flex-shrink: 1; height: 100%; padding-top: 5px; flex-direction: row; align-items: flex-start;">
+            <ui:Button text="Button" display-tooltip-when-elided="true" name="WarningButton" class="warning_button warning_button_enabled warning_button_checkmark warning_button_disabled warning_button_loading" />
+            <ui:Button display-tooltip-when-elided="true" name="ResetButton" style="-unity-font-style: bold; width: 10px; height: 10px; background-image: url(&apos;project://database/Assets/Scripts/Core.Blueprints.Editor/Icons/cross_icon.png?fileID=21300000&amp;guid=090a825f40c74474b8e24f54926baa7a&amp;type=3#cross_icon&apos;); background-color: rgba(88, 88, 88, 0); border-top-left-radius: 0; border-bottom-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-left-width: 0; border-right-width: 0; border-top-width: 0; border-bottom-width: 0; -unity-background-image-tint-color: rgb(196, 196, 196); margin-right: 0; margin-left: 5px; margin-top: 0; margin-bottom: 0; padding-left: 0; padding-right: 0; padding-top: 0; padding-bottom: 0; visibility: visible;" />
+        </ui:VisualElement>
+    </ui:GroupBox>
+</ui:UXML>

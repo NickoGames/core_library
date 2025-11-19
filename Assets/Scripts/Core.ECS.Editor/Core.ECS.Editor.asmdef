@@ -1,0 +1,23 @@
+{
+    "name": "Core.ECS.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:1d419ae17b3bc0443a27d9347a601937",
+        "GUID:7f2e816ae18db1c4cb0a5cd3fd67aad8",
+        "GUID:e424c11da76da2b4d9e872f78dcc001b",
+        "GUID:314ba499561689945a23fa664c5fd043",
+        "GUID:dbc98d1437555de41807745b2aa001ac",
+        "GUID:a56f05f35f5bab947aec72b3764e8acf"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

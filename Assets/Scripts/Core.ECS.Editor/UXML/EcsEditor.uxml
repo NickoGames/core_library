@@ -1,0 +1,28 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <ui:Template name="Hierarchy" src="project://database/Assets/Scripts/Core.ECS.Editor/UXML/Hierarchy.uxml?fileID=9197481963319205126&amp;guid=b1a9e57a3f5004442af8d79af2881120&amp;type=3#Hierarchy" />
+    <ui:Template name="Inspector" src="project://database/Assets/Scripts/Core.ECS.Editor/UXML/Inspector.uxml?fileID=9197481963319205126&amp;guid=c0701132b59508e4c9ad1524cd8abb24&amp;type=3#Inspector" />
+    <Style src="project://database/Assets/Scripts/Core.ECS.Editor/UXML/EcsEditor.uss?fileID=7433441132597879392&amp;guid=64400ae689f70274a971e84038f01ed0&amp;type=3#EcsEditor" />
+    <ui:VisualElement name="Main" style="flex-grow: 1;">
+        <uie:Toolbar style="min-width: auto; align-items: center; height: 30px; background-color: rgb(47, 47, 47); border-bottom-width: 2px;">
+            <ui:Label text="State:" display-tooltip-when-elided="true" style="margin-left: 5px; margin-right: 2px;" />
+            <ui:TextField picking-mode="Ignore" name="SelectedStateTextField" style="width: auto; padding-top: 1px; padding-bottom: 2px; max-width: 250px; min-width: 150px; flex-shrink: 1; flex-grow: 0; margin-top: 3px; margin-bottom: 3px;" />
+            <ui:Button display-tooltip-when-elided="true" name="OpenStateSelectionButton" style="background-image: url(&apos;project://database/Assets/Scripts/Core.Blueprints.Editor/Icons/folding_icon.png?fileID=2800000&amp;guid=b153b890c4c1556458375781b88a93e6&amp;type=3#folding_icon&apos;); margin-left: 0; margin-right: 5px; margin-top: 0; margin-bottom: 0; padding-left: 0; padding-right: 0; padding-top: 0; padding-bottom: 0; width: 12px; height: 12px; background-color: rgba(88, 88, 88, 0); border-left-width: 0; border-right-width: 0; border-top-width: 0; border-bottom-width: 0; border-top-left-radius: 0; border-bottom-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; -unity-background-image-tint-color: rgb(88, 88, 88);" />
+            <ui:Button text="Create" display-tooltip-when-elided="true" name="CreateStateButton" focusable="false" class="ToolbarButton" style="border-left-width: 1px; border-left-color: rgb(48, 48, 48); flex-shrink: 1;" />
+            <ui:Button text="Delete" display-tooltip-when-elided="true" name="DeleteStateButton" focusable="false" class="ToolbarButton" style="flex-shrink: 1;" />
+            <ui:Button text="Reload" display-tooltip-when-elided="true" name="ReloadButton" focusable="false" class="ToolbarButton" style="flex-shrink: 1;" />
+            <ui:VisualElement name="ToolbarExtensionElement" style="flex-grow: 0; height: 100%; align-items: center; flex-direction: row; border-left-width: 10px;" />
+            <ui:VisualElement name="HiddenFields" style="height: 100%; flex-direction: row-reverse; align-items: center; flex-grow: 1;">
+                <ui:Toggle name="ShowHiddenFields" value="false" style="flex-shrink: 1; max-width: 207px;" />
+                <ui:Label text="Hidden Fields" display-tooltip-when-elided="true" />
+            </ui:VisualElement>
+        </uie:Toolbar>
+        <ui:VisualElement name="Panels" style="flex-grow: 1; flex-direction: row; justify-content: space-between;">
+            <ui:VisualElement name="HierarchyPanel" style="border-right-width: 1px; border-right-color: rgb(35, 35, 35); width: 40%; min-width: 100px;">
+                <ui:Instance template="Hierarchy" name="Hierarchy" />
+            </ui:VisualElement>
+            <ui:VisualElement name="InspectorPanel" style="flex-grow: 1;">
+                <ui:Instance template="Inspector" name="Inspector" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

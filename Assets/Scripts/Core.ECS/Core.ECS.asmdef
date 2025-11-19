@@ -1,0 +1,17 @@
+{
+    "name": "Core.ECS",
+    "rootNamespace": "",
+    "references": [
+        "GUID:1d419ae17b3bc0443a27d9347a601937",
+        "GUID:e424c11da76da2b4d9e872f78dcc001b"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <Style src="project://database/Assets/Scripts/Game.City.Editor/CityStateEditor/UXML/CityStateEditor.uss?fileID=7433441132597879392&amp;guid=64400ae689f70274a971e84038f01ed0&amp;type=3#CityStateEditor" />
+    <ui:VisualElement name="Main" focusable="false" style="border-left-color: rgb(55, 55, 55); border-right-color: rgb(55, 55, 55); border-top-color: rgb(55, 55, 55); border-bottom-color: rgb(55, 55, 55); display: flex; visibility: visible; flex-grow: 0; align-items: stretch; flex-wrap: nowrap;">
+        <ui:VisualElement name="Background" focusable="false" class="header_background_gray" style="height: 20px; position: absolute; left: 0; top: 0; right: 0; bottom: 0; border-bottom-width: 1px; border-bottom-color: rgb(30, 30, 30); background-color: rgb(53, 53, 53);" />
+        <ui:VisualElement name="BackgroundFoldable" focusable="false" class="background_highlight" style="border-left-color: rgb(30, 30, 30); border-right-color: rgb(30, 30, 30); border-top-color: rgb(30, 30, 30); border-bottom-color: rgb(30, 30, 30); border-bottom-width: 1px; flex-grow: 1; position: absolute; left: 0; top: 0; right: 0; bottom: 0;" />
+        <ui:Foldout text=" " value="false" name="FieldFoldout" focusable="false" style="flex-grow: 1; margin-top: 0;">
+            <ui:GroupBox name="FieldGroupBox" style="margin-left: 0; margin-right: 0; margin-bottom: 0; margin-top: 0; padding-left: 0; padding-top: 5px;" />
+        </ui:Foldout>
+        <ui:VisualElement name="Foreground" focusable="false" style="position: absolute; height: 21px; flex-grow: 1; width: 100%; flex-direction: row; justify-content: space-between; align-items: center; padding-left: 1px; padding-right: 5px; padding-top: 5px; padding-bottom: 5px; -unity-font-style: italic;">
+            <ui:Label text="Component Name" display-tooltip-when-elided="true" name="NameLabel" focusable="false" style="margin-left: 18px; -unity-text-align: middle-left; flex-grow: 1; -unity-font-style: normal;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

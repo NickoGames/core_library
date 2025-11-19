@@ -1,0 +1,76 @@
+.ToolbarButton {
+    border-left-width: 0;
+    border-right-width: 1px;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 0;
+    padding-bottom: 0;
+    border-left-color: rgb(47, 47, 47);
+    height: 100%;
+    background-color: rgb(60, 60, 60);
+}
+
+.ToolbarButton:hover {
+    border-left-width: 0;
+    border-right-width: 1px;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 0;
+    padding-bottom: 0;
+    border-left-color: rgb(56, 56, 56);
+    background-color: rgb(67, 67, 67);
+    height: 100%;
+}
+
+.ToolbarButton:active {
+    border-left-width: 0;
+    border-right-width: 1px;
+    border-top-width: 0;
+    border-bottom-width: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 0;
+    padding-bottom: 0;
+    border-left-color: rgb(56, 56, 56);
+    background-color: rgb(77, 77, 77);
+    height: 100%;
+}
+
+.HierarchyEntry {
+}
+
+.HierarchyEntry:hover {
+    background-color: rgba(115, 115, 115, 0.45);
+}
+
+.HierarchyEntrySelected {
+    background-color: rgba(140, 140, 140, 0.45);
+}

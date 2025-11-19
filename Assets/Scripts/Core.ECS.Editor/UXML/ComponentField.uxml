@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <Style src="project://database/Assets/Scripts/Core.Blueprints.Editor/UXML/Blueprint_Editor_Component_Field.uss?fileID=7433441132597879392&amp;guid=b5a50de83c99ca945b1d92c64c7e9f36&amp;type=3#Blueprint_Editor_Component_Field" />
+    <ui:GroupBox name="Main" style="margin-left: 0; margin-right: 0; margin-top: 0; margin-bottom: 0; padding-left: 0; padding-top: 0; padding-bottom: 0; flex-direction: row; flex-grow: 0; justify-content: flex-start; align-items: center; padding-right: 5px;">
+        <ui:VisualElement name="FieldElement" style="flex-grow: 1;" />
+    </ui:GroupBox>
+</ui:UXML>

@@ -1,0 +1,18 @@
+{
+    "name": "Core.Test",
+    "rootNamespace": "",
+    "references": [
+        "GUID:1d419ae17b3bc0443a27d9347a601937"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}
